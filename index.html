@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Memory Game</h1>
+        <div class="game-controls">
+            <div class="timer">
+                <span>Time: </span>
+                <span id="timer">60</span>s
+            </div>
+            <button id="hintBtn" class="hint-btn">💡 Hint</button>
+            <button id="restartBtn" class="restart-btn">🔄 Restart</button>
+        </div>
+        <div id="gameBoard" class="game-board"></div>
+        <div id="message" class="message"></div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
+
